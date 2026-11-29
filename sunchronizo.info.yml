@@ -13,6 +13,6 @@ dependencies:
   - migrate_tools:migrate_tools
 
 # Information added by GitHub Action packaging script on 2026-11-29
-version: '3.7.0'
+version: '4.0.0'
 project: 'Sunchronizo'
-datestamp: 1795936057
+datestamp: 1795943927
