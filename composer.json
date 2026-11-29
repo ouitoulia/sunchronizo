@@ -18,11 +18,11 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
-        "drupal/core-recommended": "^10.3 || ^11",
-        "drupal/migrate_file": ">=2.1 || ^3.0@alpha",
+        "drupal/core-recommended": "^11",
+        "drupal/migrate_file": "^3.0@alpha",
         "drupal/migrate_plus": "^6",
         "drupal/migrate_tools": "^6",
-        "ouitoulia/lexika": "^3",
-        "ouitoulia/themethla": "^5"
+        "ouitoulia/lexika": "^4",
+        "ouitoulia/themethla": "^6"
     }
 }
