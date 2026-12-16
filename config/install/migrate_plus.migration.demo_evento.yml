@@ -6,7 +6,6 @@ dependencies:
       - sunchronizo
 id: demo_evento
 class: null
-idMap: {  }
 field_plugin_method: null
 cck_plugin_method: null
 migration_tags:
@@ -299,6 +298,7 @@ destination:
   plugin: 'entity:node'
   default_bundle: evento
   translations: true
+idMap: {  }
 migration_dependencies:
   required:
     - demo_taxonomy

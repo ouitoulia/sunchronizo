@@ -6,7 +6,6 @@ dependencies:
       - sunchronizo
 id: demo_page
 class: null
-idMap: {  }
 field_plugin_method: null
 cck_plugin_method: null
 migration_tags:
@@ -135,6 +134,7 @@ destination:
   plugin: 'entity:node'
   default_bundle: page
   translations: true
+idMap: {  }
 migration_dependencies:
   required:
     - demo_media

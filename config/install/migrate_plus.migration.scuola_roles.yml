@@ -6,7 +6,6 @@ dependencies:
       - sunchronizo
 id: scuola_roles
 class: null
-idMap: {  }
 field_plugin_method: null
 cck_plugin_method: null
 migration_tags:
@@ -59,5 +58,6 @@ process:
       source: is_admin
 destination:
   plugin: 'entity:user_role'
+idMap: {  }
 migration_dependencies: {  }
 include: null

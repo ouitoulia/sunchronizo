@@ -6,7 +6,6 @@ dependencies:
       - sunchronizo
 id: demo_paragraph_piano_di_studi
 class: null
-idMap: {  }
 field_plugin_method: null
 cck_plugin_method: null
 migration_tags:
@@ -87,6 +86,7 @@ process:
 destination:
   plugin: 'entity_reference_revisions:paragraph'
   default_bundle: piano_di_studi
+idMap: {  }
 migration_dependencies:
   required:
     - demo_taxonomy

@@ -6,7 +6,6 @@ dependencies:
       - sunchronizo
 id: demo_paragraph_call_to_action
 class: null
-idMap: {  }
 field_plugin_method: null
 cck_plugin_method: null
 migration_tags:
@@ -71,6 +70,7 @@ process:
 destination:
   plugin: 'entity_reference_revisions:paragraph'
   default_bundle: call_to_action
+idMap: {  }
 migration_dependencies:
   required:
     - demo_taxonomy

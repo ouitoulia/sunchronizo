@@ -18,7 +18,7 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
-        "drupal/core-recommended": "^11",
+        "drupal/core-recommended": "^11.5",
         "drupal/migrate_file": "^3.0@alpha",
         "drupal/migrate_plus": "^6",
         "drupal/migrate_tools": "^6",

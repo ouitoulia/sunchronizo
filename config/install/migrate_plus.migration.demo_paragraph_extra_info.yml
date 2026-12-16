@@ -6,7 +6,6 @@ dependencies:
       - sunchronizo
 id: demo_paragraph_extra_info
 class: null
-idMap: {  }
 field_plugin_method: null
 cck_plugin_method: null
 migration_tags:
@@ -133,6 +132,7 @@ process:
     default_value: und
 destination:
   plugin: 'entity_reference_revisions:paragraph'
+idMap: {  }
 migration_dependencies:
   required:
     - demo_media

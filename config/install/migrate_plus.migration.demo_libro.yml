@@ -6,7 +6,6 @@ dependencies:
       - sunchronizo
 id: demo_libro
 class: null
-idMap: {  }
 field_plugin_method: null
 cck_plugin_method: null
 migration_tags:
@@ -164,6 +163,7 @@ destination:
   plugin: 'entity:node'
   default_bundle: libro
   translations: true
+idMap: {  }
 migration_dependencies:
   required:
     - demo_taxonomy

@@ -6,7 +6,6 @@ dependencies:
       - sunchronizo
 id: demo_struttura_organizzativa
 class: null
-idMap: {  }
 field_plugin_method: null
 cck_plugin_method: null
 migration_tags:
@@ -225,6 +224,7 @@ destination:
   plugin: 'entity:node'
   default_bundle: struttura_organizzativa
   translations: true
+idMap: {  }
 migration_dependencies:
   required:
     - demo_taxonomy

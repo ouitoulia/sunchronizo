@@ -6,7 +6,6 @@ dependencies:
       - sunchronizo
 id: demo_percorso_di_studio
 class: null
-idMap: {  }
 field_plugin_method: null
 cck_plugin_method: null
 migration_tags:
@@ -237,6 +236,7 @@ destination:
   plugin: 'entity:node'
   default_bundle: percorso_di_studio
   translations: true
+idMap: {  }
 migration_dependencies:
   required:
     - demo_taxonomy

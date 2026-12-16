@@ -6,7 +6,6 @@ dependencies:
       - sunchronizo
 id: demo_menu
 class: null
-idMap: {  }
 field_plugin_method: null
 cck_plugin_method: null
 migration_tags:
@@ -151,5 +150,6 @@ process:
       default_value: 1
 destination:
   plugin: 'entity:menu_link_content'
+idMap: {  }
 migration_dependencies: {  }
 include: null

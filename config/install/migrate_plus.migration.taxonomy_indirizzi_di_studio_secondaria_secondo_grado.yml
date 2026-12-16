@@ -6,7 +6,6 @@ dependencies:
       - sunchronizo
 id: taxonomy_indirizzi_di_studio_secondaria_secondo_grado
 class: null
-idMap: {  }
 field_plugin_method: null
 cck_plugin_method: null
 migration_tags:
@@ -86,5 +85,6 @@ process:
       source: description
 destination:
   plugin: 'entity:taxonomy_term'
+idMap: {  }
 migration_dependencies: {  }
 include: null
